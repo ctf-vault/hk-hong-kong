@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: hkust-firebird-ctf
+name: HKUSTFirebird
+country: HK
+organizer:
+  name: HKUSTFirebird
+  website: http://www.ust.hk/
+website: http://ctf.firebird.sh/
+description: HKUSTFirebird is a capture-the-flag competition organised by HKUSTFirebird. The archive contains 1 edition(s), from 2024 to 2024.
+metadata:
+  established_year: 2024
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1053/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2225
+  url: https://ctftime.org/event/2225/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HKUSTFirebird
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
