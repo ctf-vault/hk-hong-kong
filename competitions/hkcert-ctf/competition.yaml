@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: hkcert-ctf
+name: HKCERT
+country: HK
+organizer:
+  name: Black Bauhinia
+  website: null
+website: https://platform.ctf.hkcert.org/
+description: HKCERT is a capture-the-flag competition organised by Black Bauhinia. The archive contains 1 edition(s), from 2024 to 2024.
+metadata:
+  established_year: 2024
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/529/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2455
+  url: https://ctftime.org/event/2455/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HKCERT
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
