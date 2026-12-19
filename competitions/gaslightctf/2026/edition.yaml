@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: gaslightctf-2026
+competition_id: gaslightctf
+year: 2026
+name: GaslightCTF 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-08-14'
+  end: '2026-08-17'
+statistics:
+  participant_count: 139
+  challenge_count: null
+references:
+- title: CTFtime event 3181
+  url: https://ctftime.org/event/3181/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GaslightCTF/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
